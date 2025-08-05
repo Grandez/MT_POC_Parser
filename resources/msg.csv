@@ -1,0 +1,4 @@
+Code:Desc:Cols
+SMR00000:Resumen ST:Elapsed;RC;Read;Write;Errors;Threads;Chunk;Timeout
+SMR01000:Resumen MT:Elapsed;RC;Read;Write;Errors;Threads;Chunk;Timeout
+SMR01001:Resumen MT:Elapsed;RC;Read;Write;Errors;Threads;Chunk;Timeout
